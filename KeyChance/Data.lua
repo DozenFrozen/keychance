@@ -28380,6 +28380,54 @@ KC.Data = {
                 },
                 {
                     l = 13,
+                    t = 1224.4,
+                    b = 2,
+                    d = 1048436,
+                    s = {"Druid-Guardian", "Shaman-Restoration", "Warrior-Arms", "Mage-Arcane", "Rogue-Subtlety"},
+                    k = {327.4, 546.3, 887.5, 1224.1},
+                    i = 86,
+                    dd = 2,
+                    bt = {73.0, 115.2, 111.2, 114.2},
+                    bp = {1093900, 1102644, 974030, 725149},
+                },
+                {
+                    l = 13,
+                    t = 1224.5,
+                    b = 2,
+                    d = 1100551,
+                    s = {"DeathKnight-Blood", "Paladin-Holy", "Mage-Arcane", "Warlock-Demonology", "Shaman-Elemental"},
+                    k = {351.9, 601.8, 917.9, 1224.1},
+                    i = 65,
+                    dd = 2,
+                    bt = {118.3, 156.0, 102.5, 108.7},
+                    bp = {1063237, 809822, 1053657, 763739},
+                },
+                {
+                    l = 13,
+                    t = 1224.5,
+                    b = 2,
+                    d = 978934,
+                    s = {"Druid-Guardian", "Shaman-Restoration", "Mage-Arcane", "Druid-Balance", "DemonHunter-Havoc"},
+                    k = {377.3, 580.0, 839.8, 1224.4},
+                    i = 145,
+                    dd = 0,
+                    bt = {124.6, 106.4, 110.1, 120.9},
+                    bp = {807435, 1145001, 685364, 797469},
+                },
+                {
+                    l = 13,
+                    t = 1224.5,
+                    b = 2,
+                    d = 978934,
+                    s = {"Druid-Guardian", "Shaman-Restoration", "Mage-Arcane", "Druid-Balance", "DemonHunter-Havoc"},
+                    k = {377.3, 580.0, 839.8, 1224.4},
+                    i = 145,
+                    dd = 0,
+                    bt = {124.6, 106.4, 110.1, 120.9},
+                    bp = {807435, 1145001, 685364, 797469},
+                },
+                {
+                    l = 13,
                     t = 1224.5,
                     b = 2,
                     d = 1041498,
@@ -73614,11 +73662,11 @@ KC.Data = {
             },
         },
         [13] = {
-            runs = 333,
+            runs = 337,
             specs = {
                 ["DeathKnight-Blood"] = {
-                    n = 72,
-                    dps = 166384,
+                    n = 73,
+                    dps = 166559,
                 },
                 ["DeathKnight-Frost"] = {
                     n = 19,
@@ -73633,24 +73681,24 @@ KC.Data = {
                     dps = 284692,
                 },
                 ["DemonHunter-Havoc"] = {
-                    n = 28,
-                    dps = 275593,
+                    n = 30,
+                    dps = 273405,
                 },
                 ["DemonHunter-Vengeance"] = {
                     n = 31,
                     dps = 142317,
                 },
                 ["Druid-Balance"] = {
-                    n = 32,
-                    dps = 296964,
+                    n = 34,
+                    dps = 295494,
                 },
                 ["Druid-Feral"] = {
                     n = 9,
                     dps = 326231,
                 },
                 ["Druid-Guardian"] = {
-                    n = 108,
-                    dps = 149422,
+                    n = 111,
+                    dps = 149577,
                 },
                 ["Druid-Restoration"] = {
                     n = 33,
@@ -73681,8 +73729,8 @@ KC.Data = {
                     dps = 273033,
                 },
                 ["Mage-Arcane"] = {
-                    n = 128,
-                    dps = 294479,
+                    n = 132,
+                    dps = 293798,
                 },
                 ["Mage-Fire"] = {
                     n = 3,
@@ -73705,8 +73753,8 @@ KC.Data = {
                     dps = 292479,
                 },
                 ["Paladin-Holy"] = {
-                    n = 86,
-                    dps = 49010,
+                    n = 87,
+                    dps = 49193,
                 },
                 ["Paladin-Protection"] = {
                     n = 82,
@@ -73737,36 +73785,36 @@ KC.Data = {
                     dps = 246088,
                 },
                 ["Rogue-Subtlety"] = {
-                    n = 121,
-                    dps = 335528,
+                    n = 122,
+                    dps = 335630,
                 },
                 ["Shaman-Elemental"] = {
-                    n = 86,
-                    dps = 300541,
+                    n = 87,
+                    dps = 300481,
                 },
                 ["Shaman-Enhancement"] = {
                     n = 27,
                     dps = 298186,
                 },
                 ["Shaman-Restoration"] = {
-                    n = 107,
-                    dps = 42207,
+                    n = 110,
+                    dps = 42291,
                 },
                 ["Warlock-Affliction"] = {
                     n = 12,
                     dps = 287086,
                 },
                 ["Warlock-Demonology"] = {
-                    n = 79,
-                    dps = 297135,
+                    n = 80,
+                    dps = 297240,
                 },
                 ["Warlock-Destruction"] = {
                     n = 7,
                     dps = 303390,
                 },
                 ["Warrior-Arms"] = {
-                    n = 104,
-                    dps = 278418,
+                    n = 105,
+                    dps = 277625,
                 },
                 ["Warrior-Fury"] = {
                     n = 25,
