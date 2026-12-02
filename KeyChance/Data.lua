@@ -87844,6 +87844,30 @@ KC.Data = {
                 },
                 {
                     l = 22,
+                    t = 1778.9,
+                    b = 1,
+                    d = 1668032,
+                    s = {"DeathKnight-Blood", "Paladin-Holy", "Shaman-Elemental", "DemonHunter-Havoc", "Rogue-Subtlety"},
+                    k = {687.4, 1056.9, 1778.6},
+                    i = 98,
+                    dd = 6,
+                    bt = {206.4, 214.1, 213.3},
+                    bp = {888026, 810407, 1515553},
+                },
+                {
+                    l = 22,
+                    t = 1779.1,
+                    b = 1,
+                    d = 1631903,
+                    s = {"DeathKnight-Blood", "Paladin-Holy", "Rogue-Subtlety", "Hunter-BeastMastery", "Shaman-Elemental"},
+                    k = {670.1, 1065.9, 1778.8},
+                    i = 75,
+                    dd = 2,
+                    bt = {232.9, 229.1, 222.0},
+                    bp = {788859, 757738, 1622352},
+                },
+                {
+                    l = 22,
                     t = 1726.9,
                     b = 1,
                     d = 1670794,
@@ -94079,11 +94103,11 @@ KC.Data = {
             },
         },
         [22] = {
-            runs = 421,
+            runs = 423,
             specs = {
                 ["DeathKnight-Blood"] = {
-                    n = 91,
-                    dps = 281377,
+                    n = 93,
+                    dps = 281013,
                 },
                 ["DeathKnight-Frost"] = {
                     n = 18,
@@ -94098,8 +94122,8 @@ KC.Data = {
                     dps = 457477,
                 },
                 ["DemonHunter-Havoc"] = {
-                    n = 70,
-                    dps = 404552,
+                    n = 71,
+                    dps = 404454,
                 },
                 ["DemonHunter-Vengeance"] = {
                     n = 1,
@@ -94122,8 +94146,8 @@ KC.Data = {
                     dps = 125411,
                 },
                 ["Hunter-BeastMastery"] = {
-                    n = 11,
-                    dps = 425891,
+                    n = 12,
+                    dps = 424930,
                 },
                 ["Hunter-Survival"] = {
                     n = 3,
@@ -94154,8 +94178,8 @@ KC.Data = {
                     dps = 457879,
                 },
                 ["Paladin-Holy"] = {
-                    n = 304,
-                    dps = 80914,
+                    n = 306,
+                    dps = 80932,
                 },
                 ["Paladin-Protection"] = {
                     n = 7,
@@ -94182,12 +94206,12 @@ KC.Data = {
                     dps = 442753,
                 },
                 ["Rogue-Subtlety"] = {
-                    n = 289,
-                    dps = 494785,
+                    n = 291,
+                    dps = 494665,
                 },
                 ["Shaman-Elemental"] = {
-                    n = 297,
-                    dps = 446846,
+                    n = 299,
+                    dps = 446656,
                 },
                 ["Shaman-Enhancement"] = {
                     n = 8,
