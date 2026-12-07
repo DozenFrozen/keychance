@@ -2,7 +2,7 @@
 local _, KC = ...
 
 KC.Data = {
-    generated = "2026-12-06",
+    generated = "2026-12-07",
     zone = {
         id = 55,
         name = "Mythic+ Season 2",
