@@ -432,6 +432,65 @@ def fetch_boss_names(api, cache, encounters):
     return {int(k): v for k, v in names.items()}
 
 
+def parse_regions(spec):
+    """"EU,US" -> ["EU", "US"]; пусто -> [None] (все регионы одной выборкой)."""
+    regions = [r.strip().upper() for r in (spec or "").split(",") if r.strip()]
+    return regions or [None]
+
+
+# Выбор базы в игре: регион игрока по GetCurrentRegion(). Если базы его региона нет (KR, TW, CN)
+# или она скачана меньше чем наполовину от самой большой — берётся самая большая.
+# Ненужные базы после выбора уходят из памяти вместе с локальной таблицей R.
+LUA_PICK = """
+local REGION_NAMES = { [1] = "US", [2] = "KR", [3] = "EU", [4] = "TW", [5] = "CN" }
+
+local function CountRuns(d)
+    local n = 0
+    for _, dungeon in pairs(d and d.dungeons or {}) do
+        n = n + #(dungeon.runs or {})
+    end
+    return n
+end
+
+local best
+for name in pairs(R) do
+    if not best or CountRuns(R[name]) > CountRuns(R[best]) then
+        best = name
+    end
+end
+
+local ok, id = pcall(GetCurrentRegion)
+local mine = ok and REGION_NAMES[id] or nil
+if not (mine and R[mine] and best and CountRuns(R[mine]) * 2 >= CountRuns(R[best])) then
+    mine = best
+end
+
+KC.Data = mine and R[mine] or {}
+KC.Data.region = mine
+KC.Data.playerRegion = ok and REGION_NAMES[id] or nil
+"""
+
+
+def write_data(path, by_region, complete, boss_names):
+    """Data.lua со всеми регионами. Каждый данж и мета — в отдельной функции: у Lua 5.1 предел
+    ~262 тыс. констант на функцию, и две большие базы в одном куске кода в него упираются."""
+    out = ["-- Сгенерировано tools/wcl_fetch.py — не редактируйте вручную\n",
+           "local _, KC = ...\n\n",
+           "local R = {}\n"]
+    for region, data in by_region.items():
+        name = region or "ALL"
+        header = {"generated": data["generated"], "complete": complete, "zone": data["zone"],
+                  "bossNames": boss_names, "dungeons": {}}
+        out.append(f"\n-- ===== {name} =====\n")
+        out.append(f"R.{name} = {to_lua(header)}\n")
+        for instance_id, dungeon in data["dungeons"].items():
+            out.append(f"R.{name}.dungeons[{instance_id}] = (function() return {to_lua(dungeon)} end)()\n")
+        out.append(f"R.{name}.meta = (function() return {to_lua(data['meta'])} end)()\n")
+    out.append(LUA_PICK)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("".join(out))
+
+
 def build_data(zone, runs_by_dungeon):
     dungeons, meta = {}, defaultdict(lambda: {"runs": 0, "specs": defaultdict(lambda: [0, 0.0, 0])})
     for enc, info in runs_by_dungeon.items():
@@ -479,7 +538,8 @@ def main():
                     help="уровни ключей в порядке важности: сначала качается первая группа целиком, потом следующая")
     ap.add_argument("--runs", default="25,50,100",
                     help="забегов на данж и уровень, волнами: сначала все уровни до 25, потом все до 50 и т.д.")
-    ap.add_argument("--region", help="регион серверов: EU, US, KR, TW, CN (по умолчанию все)")
+    ap.add_argument("--region", help="регионы серверов через запятую: EU, US, KR, TW, CN — для каждого своя база, "
+                                     "аддон сам берёт базу региона игрока (по умолчанию — одна база по всем)")
     ap.add_argument("--dungeon", action="append", help="только эти данжи (часть названия), можно несколько")
     ap.add_argument("--out", default=DEFAULT_OUT)
     ap.add_argument("--cache", default=DEFAULT_CACHE)
@@ -498,8 +558,14 @@ def main():
     if not args.client_id or not args.client_secret:
         sys.exit("Нужны WCL_CLIENT_ID и WCL_CLIENT_SECRET (https://www.warcraftlogs.com/api/clients/)")
 
-    api = WCL(args.client_id, args.client_secret, no_wait=args.no_wait, max_minutes=args.max_minutes)
-    zone = find_zone(api, args.zone)
+    regions = parse_regions(args.region)
+    try:
+        api = WCL(args.client_id, args.client_secret, no_wait=args.no_wait, max_minutes=args.max_minutes)
+        zone = find_zone(api, args.zone)
+    except OutOfPoints:
+        # лимит кончился ещё до начала: это не ошибка, просто ждём сброса (на сервере цепочка не обрывается)
+        print("Очки API на этот час закончились ещё до начала — данные не менялись, следующий запуск продолжит")
+        return
     print(f"Зона: {zone['name']} (id {zone['id']}), данжей: {len(zone['encounters'])}")
     br = zone.get("brackets") or {}
     levels = parse_levels(args.levels, br.get("min") or 2, br.get("max") or 30)
@@ -533,22 +599,23 @@ def main():
         # имена боссов — в начале: на сервере запуск обычно обрывается лимитом API, до конца он не доходит
         fetch_boss_names(api, cache, encounters)
         # волна за волной (25, 50, 100 забегов), внутри волны — уровень за уровнем по всем данжам:
-        # так самые важные уровни получают первую порцию данных раньше всех
-        for tier, level in ((t, l) for t in tiers for l in levels):
+        # так самые важные уровни получают первую порцию данных раньше всех.
+        # Регионы — внутри уровня, по очереди: базы всех регионов растут одновременно
+        for tier, level, region in ((t, l, r) for t in tiers for l in levels for r in regions):
             for enc in encounters:
                 # номер "bracket" в рейтинге WCL не всегда равен уровню ключа (в S2 Midnight: bracket N = ключ +N+1);
                 # смещение определяется по первому скачанному забегу
                 bracket = level - cache.get("bracket_offset", 0)
-                rk_key = f"rk:{enc['id']}:{bracket}:{args.region}"
+                rk_key = f"rk:{enc['id']}:{bracket}:{region}"
                 entry = cache.get(rk_key)
                 if isinstance(entry, list):  # самый старый формат кэша — просто список
                     entry = cache[rk_key] = {"t": time.time(), "keys": entry}
                 if entry and "visited" not in entry:  # переходим на выборку по всей глубине рейтинга
-                    entry = cache[rk_key] = ranked_runs(api, enc["id"], bracket, 0, args.region, entry)
+                    entry = cache[rk_key] = ranked_runs(api, enc["id"], bracket, 0, region, entry)
                 if entry and time.time() - entry["t"] >= args.refresh_days * 86400:
                     entry = None  # рейтинг устарел — начинаем листать заново
                 if not entry or (len(entry["keys"]) < tier and not entry.get("done")):
-                    entry = cache[rk_key] = ranked_runs(api, enc["id"], bracket, tier, args.region, entry)
+                    entry = cache[rk_key] = ranked_runs(api, enc["id"], bracket, tier, region, entry)
                 keys = rk_keys(entry)[:tier]
                 fetched = 0
                 for code, fid in keys:
@@ -578,7 +645,7 @@ def main():
                 if fetched:
                     got = sorted({cache[f"{c}:{f}"]["l"] for c, f in keys if cache.get(f"{c}:{f}")})
                     shown = "/".join(f"+{l}" for l in got) or f"+{level}"
-                    print(f"  {enc['name']} {shown}: {len(keys)} забегов (новых {fetched})")
+                    print(f"  [{region or 'все'}] {enc['name']} {shown}: {len(keys)} забегов (новых {fetched})")
     except OutOfPoints:
         complete = False
         print("Очки API на этот час закончились — сохраняю, следующий запуск продолжит")
@@ -588,16 +655,13 @@ def main():
     finally:
         save_cache()
 
-    data = build_data(zone, collect_runs(zone, cache, levels, args.region, args.dungeon))
-    data["complete"] = complete
-    data["bossNames"] = {int(k): v for k, v in cache.get("boss_names", {}).items()}
-    with open(args.out, "w", encoding="utf-8") as fh:
-        fh.write("-- Сгенерировано tools/wcl_fetch.py — не редактируйте вручную\n")
-        fh.write("local _, KC = ...\n\nKC.Data = ")
-        fh.write(to_lua(data))
-        fh.write("\n")
-    total = sum(len(d["runs"]) for d in data["dungeons"].values())
-    print(f"Готово: {total} забегов в {len(data['dungeons'])} данжах -> {os.path.abspath(args.out)}")
+    by_region = {r: build_data(zone, collect_runs(zone, cache, levels, r, args.dungeon)) for r in regions}
+    boss_names = {int(k): v for k, v in cache.get("boss_names", {}).items()}
+    write_data(args.out, by_region, complete, boss_names)
+    for r, data in by_region.items():
+        total = sum(len(d["runs"]) for d in data["dungeons"].values())
+        print(f"Готово [{r or 'все'}]: {total} забегов в {len(data['dungeons'])} данжах")
+    print(f"-> {os.path.abspath(args.out)}")
 
 
 if __name__ == "__main__":
