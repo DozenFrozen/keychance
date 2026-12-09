@@ -83,29 +83,49 @@ def print_stats():
         return
     with open(path, encoding="utf-8") as fh:
         text = fh.read()
-    text = text.split("\n    meta = {")[0]  # дальше идёт сводка по спекам, не забеги
-
     generated = re.search(r'generated = "([^"]+)"', text)
-    starts = [(m.start(), m.group(1)) for m in re.finditer(r'\[\d+\] = \{\s+name = "([^"]+)"', text)]
-    per_level, per_dungeon = Counter(), {}
-    for i, (pos, name) in enumerate(starts):
-        block = text[pos:starts[i + 1][0] if i + 1 < len(starts) else len(text)]
-        levels = [int(x) for x in re.findall(r"\bl = (\d+),", block)]
-        per_dungeon[name] = len(levels)
-        per_level.update(levels)
 
-    total = sum(per_level.values())
+    # новый формат: блоки по регионам "R.EU = {", "R.EU.dungeons[id] = ...", "R.EU.meta = ..."
+    stats = {}  # регион -> (Counter по уровням, {данж: забегов})
+    blocks = re.split(r"\n(?=R\.\w+)", text)
+    if len(blocks) > 1:
+        for block in blocks:
+            m = re.match(r'R\.(\w+)\.dungeons\[\d+\] = .*?name = "([^"]+)"', block, re.S)
+            if not m:
+                hm = re.match(r"R\.(\w+) = \{", block)
+                if hm:
+                    stats.setdefault(hm.group(1), (Counter(), {}))
+                continue
+            levels = [int(x) for x in re.findall(r"\bl = (\d+),", block)]
+            per_level, per_dungeon = stats.setdefault(m.group(1), (Counter(), {}))
+            per_dungeon[m.group(2)] = len(levels)
+            per_level.update(levels)
+    else:  # старый формат: одна база
+        text = text.split("\n    meta = {")[0]  # дальше идёт сводка по спекам, не забеги
+        per_level, per_dungeon = Counter(), {}
+        starts = [(m.start(), m.group(1)) for m in re.finditer(r'\[\d+\] = \{\s+name = "([^"]+)"', text)]
+        for i, (pos, name) in enumerate(starts):
+            block = text[pos:starts[i + 1][0] if i + 1 < len(starts) else len(text)]
+            levels = [int(x) for x in re.findall(r"\bl = (\d+),", block)]
+            per_dungeon[name] = len(levels)
+            per_level.update(levels)
+        stats["EU"] = (per_level, per_dungeon)
+
     print("\n================ БАЗА ЗАБЕГОВ ================")
-    print(f"Данные от: {generated.group(1) if generated else '?'}    Всего забегов: {total}\n")
-    top = max(per_level.values(), default=1)
-    print(" Ключ  Забегов")
+    print(f"Данные от: {generated.group(1) if generated else '?'}    "
+          + "   ".join(f"{r}: {sum(pl.values())}" for r, (pl, _) in stats.items()))
+    names = list(stats)
+    top = max((n for pl, _ in stats.values() for n in pl.values()), default=1)
+    print("\n Ключ  " + "".join(f"{r:>7}" for r in names))
     for level in range(2, 31):
-        n = per_level.get(level, 0)
-        bar = "█" * round(20 * n / top) if n else ""
-        print(f"  +{level:<3} {n:>5}  {bar if n else '— ещё не скачано'}")
-    print("\n Данж                       Забегов")
-    for name, n in sorted(per_dungeon.items(), key=lambda x: -x[1]):
-        print(f"  {name:<26} {n:>5}")
+        counts = [stats[r][0].get(level, 0) for r in names]
+        bar = "█" * round(20 * counts[0] / top) if counts[0] else ""
+        cells = "".join(f"{n:>7}" if n else f"{'—':>7}" for n in counts)
+        print(f"  +{level:<3}{cells}  {bar}")
+    print("\n Данж                      " + "".join(f"{r:>7}" for r in names))
+    dungeons = sorted({d for _, pd in stats.values() for d in pd})
+    for d in dungeons:
+        print(f"  {d:<25}" + "".join(f"{stats[r][1].get(d, 0):>7}" for r in names))
 
 
 def print_server_status(repo):
@@ -170,7 +190,7 @@ def main():
     print("Качаю данные, это может занять долго. Не закрывайте окно.\n")
     sys.argv = [
         "wcl_fetch.py", "--client-id", s["client_id"], "--client-secret", s["client_secret"],
-        "--levels", "10-22,2-9,23-30", "--runs", "25", "--region", "EU",
+        "--levels", "10-22,2-9,23-30", "--runs", "25", "--region", "EU,US",
     ]
     try:
         wcl_fetch.main()
