@@ -83591,6 +83591,18 @@ R.US.dungeons[2825] = (function() return {
             bt = {123.3, 108.1, 108.0},
             bp = {622205, 591226, 536837},
         },
+        {
+            l = 12,
+            t = 1026.5,
+            b = 3,
+            d = 1050091,
+            s = {"Druid-Guardian", "Paladin-Holy", "Mage-Fire", "Shaman-Elemental", "Warrior-Arms"},
+            k = {295.1, 708.7, 1026.4},
+            i = 58,
+            dd = 0,
+            bt = {106.7, 85.6, 81.1},
+            bp = {712643, 702384, 716046},
+        },
     },
 } end)()
 R.US.dungeons[1762] = (function() return {
@@ -84197,6 +84209,18 @@ R.US.dungeons[1762] = (function() return {
             dd = 1,
             bt = {97.5, 111.7, 130.2, 105.4},
             bp = {549937, 564242, 594972, 789222},
+        },
+        {
+            l = 12,
+            t = 1107.3,
+            b = 3,
+            d = 806062,
+            s = {"DeathKnight-Blood", "Shaman-Restoration", "Warrior-Fury", "Mage-Arcane", "Hunter-BeastMastery"},
+            k = {228.2, 625.9, 899.7, 1106.9},
+            i = 29,
+            dd = 1,
+            bt = {106.8, 106.6, 126.7, 107.7},
+            bp = {554659, 630559, 516679, 849335},
         },
     },
 } end)()
@@ -87555,11 +87579,11 @@ R.US.meta = (function() return {
         },
     },
     [12] = {
-        runs = 49,
+        runs = 51,
         specs = {
             ["DeathKnight-Blood"] = {
-                n = 8,
-                dps = 164349,
+                n = 9,
+                dps = 166109,
             },
             ["DeathKnight-Frost"] = {
                 n = 6,
@@ -87590,8 +87614,8 @@ R.US.meta = (function() return {
                 dps = 338925,
             },
             ["Druid-Guardian"] = {
-                n = 13,
-                dps = 156840,
+                n = 14,
+                dps = 154170,
             },
             ["Druid-Restoration"] = {
                 n = 4,
@@ -87610,8 +87634,8 @@ R.US.meta = (function() return {
                 dps = 65116,
             },
             ["Hunter-BeastMastery"] = {
-                n = 15,
-                dps = 317333,
+                n = 16,
+                dps = 311090,
             },
             ["Hunter-Marksmanship"] = {
                 n = 4,
@@ -87622,12 +87646,12 @@ R.US.meta = (function() return {
                 dps = 295533,
             },
             ["Mage-Arcane"] = {
-                n = 20,
-                dps = 267136,
+                n = 21,
+                dps = 265749,
             },
             ["Mage-Fire"] = {
-                n = 1,
-                dps = 229091,
+                n = 2,
+                dps = 298696,
             },
             ["Mage-Frost"] = {
                 n = 4,
@@ -87646,8 +87670,8 @@ R.US.meta = (function() return {
                 dps = 265757,
             },
             ["Paladin-Holy"] = {
-                n = 10,
-                dps = 49946,
+                n = 11,
+                dps = 48338,
             },
             ["Paladin-Protection"] = {
                 n = 18,
@@ -87682,16 +87706,16 @@ R.US.meta = (function() return {
                 dps = 314288,
             },
             ["Shaman-Elemental"] = {
-                n = 9,
-                dps = 288404,
+                n = 10,
+                dps = 281716,
             },
             ["Shaman-Enhancement"] = {
                 n = 4,
                 dps = 237011,
             },
             ["Shaman-Restoration"] = {
-                n = 18,
-                dps = 47865,
+                n = 19,
+                dps = 46888,
             },
             ["Warlock-Affliction"] = {
                 n = 1,
@@ -87702,12 +87726,12 @@ R.US.meta = (function() return {
                 dps = 311884,
             },
             ["Warrior-Arms"] = {
-                n = 9,
-                dps = 272807,
+                n = 10,
+                dps = 276380,
             },
             ["Warrior-Fury"] = {
-                n = 2,
-                dps = 289504,
+                n = 3,
+                dps = 240041,
             },
             ["Warrior-Protection"] = {
                 n = 3,
