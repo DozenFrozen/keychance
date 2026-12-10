@@ -94215,6 +94215,18 @@ R.US.dungeons[1877] = (function() return {
             bt = {132.4, 126.9, 140.3, 168.0},
             bp = {599013, 1376808, 600556, 654973},
         },
+        {
+            l = 16,
+            t = 1382.7,
+            b = 2,
+            d = 1173442,
+            s = {"Paladin-Protection", "Shaman-Restoration", "Hunter-BeastMastery", "Shaman-Enhancement", "Warrior-Fury"},
+            k = {261.8, 672.9, 957.9, 1382.4},
+            i = 75,
+            dd = 2,
+            bt = {143.2, 141.6, 142.2, 190.4},
+            bp = {553647, 1239437, 594615, 655205},
+        },
     },
 } end)()
 R.US.dungeons[2859] = (function() return {
@@ -98811,7 +98823,7 @@ R.US.meta = (function() return {
         },
     },
     [16] = {
-        runs = 134,
+        runs = 135,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 44,
@@ -98866,8 +98878,8 @@ R.US.meta = (function() return {
                 dps = 67364,
             },
             ["Hunter-BeastMastery"] = {
-                n = 36,
-                dps = 307557,
+                n = 37,
+                dps = 307482,
             },
             ["Hunter-Marksmanship"] = {
                 n = 4,
@@ -98906,8 +98918,8 @@ R.US.meta = (function() return {
                 dps = 54275,
             },
             ["Paladin-Protection"] = {
-                n = 16,
-                dps = 170738,
+                n = 17,
+                dps = 169631,
             },
             ["Paladin-Retribution"] = {
                 n = 39,
@@ -98938,12 +98950,12 @@ R.US.meta = (function() return {
                 dps = 319409,
             },
             ["Shaman-Enhancement"] = {
-                n = 13,
-                dps = 318780,
+                n = 14,
+                dps = 322148,
             },
             ["Shaman-Restoration"] = {
-                n = 49,
-                dps = 41256,
+                n = 50,
+                dps = 40981,
             },
             ["Warlock-Affliction"] = {
                 n = 1,
@@ -98958,8 +98970,8 @@ R.US.meta = (function() return {
                 dps = 306153,
             },
             ["Warrior-Fury"] = {
-                n = 12,
-                dps = 332386,
+                n = 13,
+                dps = 331685,
             },
             ["Warrior-Protection"] = {
                 n = 5,
