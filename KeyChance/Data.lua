@@ -124661,6 +124661,30 @@ R.US.dungeons[2923] = (function() return {
             bt = {99.8, 120.2, 111.9},
             bp = {267476, 246657, 273267},
         },
+        {
+            l = 6,
+            t = 1002.3,
+            b = 3,
+            d = 514376,
+            s = {"Druid-Guardian", "Shaman-Restoration", "Paladin-Retribution", "DemonHunter-Havoc", "Evoker-Augmentation"},
+            k = {368.1, 606.6, 1002.0},
+            i = 27,
+            dd = 0,
+            bt = {82.5, 87.8, 115.9},
+            bp = {346565, 342555, 281805},
+        },
+        {
+            l = 6,
+            t = 994.6,
+            b = 3,
+            d = 489353,
+            s = {"Druid-Guardian", "Paladin-Holy", "Mage-Frost", "Paladin-Retribution", "Paladin-Retribution"},
+            k = {377.0, 652.0, 994.5},
+            i = 27,
+            dd = 1,
+            bt = {106.1, 102.3, 101.8},
+            bp = {269320, 296904, 321149},
+        },
     },
 } end)()
 R.US.meta = (function() return {
@@ -125321,7 +125345,7 @@ R.US.meta = (function() return {
         },
     },
     [6] = {
-        runs = 174,
+        runs = 176,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 26,
@@ -125340,8 +125364,8 @@ R.US.meta = (function() return {
                 dps = 131318,
             },
             ["DemonHunter-Havoc"] = {
-                n = 15,
-                dps = 155375,
+                n = 16,
+                dps = 152520,
             },
             ["DemonHunter-Vengeance"] = {
                 n = 16,
@@ -125356,16 +125380,16 @@ R.US.meta = (function() return {
                 dps = 150690,
             },
             ["Druid-Guardian"] = {
-                n = 48,
-                dps = 84692,
+                n = 50,
+                dps = 84479,
             },
             ["Druid-Restoration"] = {
                 n = 29,
                 dps = 11875,
             },
             ["Evoker-Augmentation"] = {
-                n = 3,
-                dps = 109404,
+                n = 4,
+                dps = 108033,
             },
             ["Evoker-Devastation"] = {
                 n = 6,
@@ -125396,8 +125420,8 @@ R.US.meta = (function() return {
                 dps = 139777,
             },
             ["Mage-Frost"] = {
-                n = 19,
-                dps = 133083,
+                n = 20,
+                dps = 131059,
             },
             ["Monk-Brewmaster"] = {
                 n = 13,
@@ -125412,16 +125436,16 @@ R.US.meta = (function() return {
                 dps = 140034,
             },
             ["Paladin-Holy"] = {
-                n = 34,
-                dps = 20523,
+                n = 35,
+                dps = 20312,
             },
             ["Paladin-Protection"] = {
                 n = 43,
                 dps = 89230,
             },
             ["Paladin-Retribution"] = {
-                n = 46,
-                dps = 145731,
+                n = 49,
+                dps = 147078,
             },
             ["Priest-Discipline"] = {
                 n = 10,
@@ -125456,8 +125480,8 @@ R.US.meta = (function() return {
                 dps = 163572,
             },
             ["Shaman-Restoration"] = {
-                n = 37,
-                dps = 18996,
+                n = 38,
+                dps = 19088,
             },
             ["Warlock-Affliction"] = {
                 n = 7,
