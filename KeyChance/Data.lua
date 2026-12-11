@@ -98479,6 +98479,18 @@ R.US.dungeons[1762] = (function() return {
             bp = {589835, 710758, 537963, 1071281},
         },
         {
+            l = 12,
+            t = 1132.9,
+            b = 3,
+            d = 789521,
+            s = {"Druid-Guardian", "Druid-Restoration", "Shaman-Enhancement", "Rogue-Subtlety", "Rogue-Subtlety"},
+            k = {235.3, 673.2, 937.9, 1132.4},
+            i = 34,
+            dd = 0,
+            bt = {114.7, 120.0, 143.0, 106.9},
+            bp = {515954, 592435, 624717, 849761},
+        },
+        {
             l = 13,
             t = 1071.8,
             b = 3,
@@ -141827,7 +141839,7 @@ R.US.meta = (function() return {
         },
     },
     [12] = {
-        runs = 261,
+        runs = 262,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 54,
@@ -141862,12 +141874,12 @@ R.US.meta = (function() return {
                 dps = 326099,
             },
             ["Druid-Guardian"] = {
-                n = 72,
-                dps = 141477,
+                n = 73,
+                dps = 141251,
             },
             ["Druid-Restoration"] = {
-                n = 36,
-                dps = 31004,
+                n = 37,
+                dps = 30651,
             },
             ["Evoker-Augmentation"] = {
                 n = 6,
@@ -141950,16 +141962,16 @@ R.US.meta = (function() return {
                 dps = 196509,
             },
             ["Rogue-Subtlety"] = {
-                n = 63,
-                dps = 306430,
+                n = 65,
+                dps = 302930,
             },
             ["Shaman-Elemental"] = {
                 n = 52,
                 dps = 276773,
             },
             ["Shaman-Enhancement"] = {
-                n = 33,
-                dps = 272671,
+                n = 34,
+                dps = 272332,
             },
             ["Shaman-Restoration"] = {
                 n = 90,
