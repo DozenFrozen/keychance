@@ -69505,6 +69505,42 @@ R.EU.dungeons[1877] = (function() return {
             bp = {464669, 909212, 538440, 450154},
         },
         {
+            l = 10,
+            t = 1087.0,
+            b = 3,
+            d = 824906,
+            s = {"Paladin-Protection", "Priest-Holy", "Rogue-Subtlety", "Paladin-Retribution", "Hunter-BeastMastery"},
+            k = {215.5, 551.0, 749.0, 1086.8},
+            i = 67,
+            dd = 0,
+            bt = {111.3, 84.7, 73.5, 157.6},
+            bp = {422998, 873814, 649816, 431135},
+        },
+        {
+            l = 10,
+            t = 942.1,
+            b = 3,
+            d = 943236,
+            s = {"Warrior-Protection", "Druid-Restoration", "DemonHunter-Havoc", "Mage-Arcane", "Rogue-Subtlety"},
+            k = {182.7, 437.1, 626.0, 941.7},
+            i = 43,
+            dd = 1,
+            bt = {93.3, 84.7, 81.1, 121.7},
+            bp = {528403, 877909, 588017, 497958},
+        },
+        {
+            l = 10,
+            t = 942.1,
+            b = 3,
+            d = 943236,
+            s = {"Warrior-Protection", "Druid-Restoration", "DemonHunter-Havoc", "Mage-Arcane", "Rogue-Subtlety"},
+            k = {182.7, 437.1, 626.0, 941.7},
+            i = 43,
+            dd = 1,
+            bt = {93.3, 84.7, 81.1, 121.7},
+            bp = {528403, 877909, 588017, 497958},
+        },
+        {
             l = 11,
             t = 1059.6,
             b = 3,
@@ -110454,7 +110490,7 @@ R.EU.meta = (function() return {
         },
     },
     [10] = {
-        runs = 568,
+        runs = 571,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 137,
@@ -110473,8 +110509,8 @@ R.EU.meta = (function() return {
                 dps = 247538,
             },
             ["DemonHunter-Havoc"] = {
-                n = 76,
-                dps = 220039,
+                n = 78,
+                dps = 222780,
             },
             ["DemonHunter-Vengeance"] = {
                 n = 56,
@@ -110493,8 +110529,8 @@ R.EU.meta = (function() return {
                 dps = 138079,
             },
             ["Druid-Restoration"] = {
-                n = 71,
-                dps = 22477,
+                n = 73,
+                dps = 22519,
             },
             ["Evoker-Augmentation"] = {
                 n = 10,
@@ -110509,8 +110545,8 @@ R.EU.meta = (function() return {
                 dps = 49401,
             },
             ["Hunter-BeastMastery"] = {
-                n = 176,
-                dps = 242227,
+                n = 177,
+                dps = 242655,
             },
             ["Hunter-Marksmanship"] = {
                 n = 36,
@@ -110521,8 +110557,8 @@ R.EU.meta = (function() return {
                 dps = 269307,
             },
             ["Mage-Arcane"] = {
-                n = 165,
-                dps = 264386,
+                n = 167,
+                dps = 263570,
             },
             ["Mage-Fire"] = {
                 n = 10,
@@ -110549,20 +110585,20 @@ R.EU.meta = (function() return {
                 dps = 36401,
             },
             ["Paladin-Protection"] = {
-                n = 121,
-                dps = 135926,
+                n = 122,
+                dps = 135656,
             },
             ["Paladin-Retribution"] = {
-                n = 178,
-                dps = 249057,
+                n = 179,
+                dps = 249174,
             },
             ["Priest-Discipline"] = {
                 n = 34,
                 dps = 22465,
             },
             ["Priest-Holy"] = {
-                n = 133,
-                dps = 23629,
+                n = 134,
+                dps = 23534,
             },
             ["Priest-Shadow"] = {
                 n = 44,
@@ -110577,8 +110613,8 @@ R.EU.meta = (function() return {
                 dps = 172441,
             },
             ["Rogue-Subtlety"] = {
-                n = 148,
-                dps = 286366,
+                n = 151,
+                dps = 285343,
             },
             ["Shaman-Elemental"] = {
                 n = 135,
@@ -110613,8 +110649,8 @@ R.EU.meta = (function() return {
                 dps = 257919,
             },
             ["Warrior-Protection"] = {
-                n = 72,
-                dps = 124618,
+                n = 74,
+                dps = 124148,
             },
         },
     },
