@@ -250383,6 +250383,18 @@ R.US.dungeons[2859] = (function() return {
             bp = {1193755, 717918, 611522, 1144524},
         },
         {
+            l = 16,
+            t = 1375.5,
+            b = 2,
+            d = 1280225,
+            s = {"Druid-Guardian", "Shaman-Restoration", "Warrior-Arms", "Mage-Arcane", "Rogue-Assassination"},
+            k = {433.6, 693.7, 980.4, 1375.1},
+            i = 109,
+            dd = 0,
+            bt = {174.7, 172.0, 168.6, 147.3},
+            bp = {1193755, 717918, 611522, 1144524},
+        },
+        {
             l = 17,
             t = 1259.4,
             b = 2,
@@ -266530,6 +266542,18 @@ R.US.dungeons[2923] = (function() return {
             bp = {518048, 632605, 879938},
         },
         {
+            l = 16,
+            t = 1380.7,
+            b = 2,
+            d = 1180159,
+            s = {"DeathKnight-Blood", "Paladin-Holy", "Hunter-BeastMastery", "Mage-Arcane", "Warrior-Arms"},
+            k = {534.6, 825.3, 1380.3},
+            i = 61,
+            dd = 4,
+            bt = {155.4, 140.0, 156.1},
+            bp = {535889, 647236, 1063749},
+        },
+        {
             l = 17,
             t = 1254.9,
             b = 2,
@@ -276835,11 +276859,11 @@ R.US.meta = (function() return {
         },
     },
     [16] = {
-        runs = 749,
+        runs = 751,
         specs = {
             ["DeathKnight-Blood"] = {
-                n = 235,
-                dps = 177887,
+                n = 236,
+                dps = 178002,
             },
             ["DeathKnight-Frost"] = {
                 n = 54,
@@ -276870,8 +276894,8 @@ R.US.meta = (function() return {
                 dps = 327977,
             },
             ["Druid-Guardian"] = {
-                n = 246,
-                dps = 163324,
+                n = 247,
+                dps = 163345,
             },
             ["Druid-Restoration"] = {
                 n = 39,
@@ -276890,8 +276914,8 @@ R.US.meta = (function() return {
                 dps = 63508,
             },
             ["Hunter-BeastMastery"] = {
-                n = 188,
-                dps = 313931,
+                n = 189,
+                dps = 313769,
             },
             ["Hunter-Marksmanship"] = {
                 n = 26,
@@ -276902,8 +276926,8 @@ R.US.meta = (function() return {
                 dps = 300311,
             },
             ["Mage-Arcane"] = {
-                n = 291,
-                dps = 314406,
+                n = 293,
+                dps = 314464,
             },
             ["Mage-Fire"] = {
                 n = 5,
@@ -276926,8 +276950,8 @@ R.US.meta = (function() return {
                 dps = 319665,
             },
             ["Paladin-Holy"] = {
-                n = 219,
-                dps = 46714,
+                n = 220,
+                dps = 46766,
             },
             ["Paladin-Protection"] = {
                 n = 122,
@@ -276950,8 +276974,8 @@ R.US.meta = (function() return {
                 dps = 290687,
             },
             ["Rogue-Assassination"] = {
-                n = 60,
-                dps = 313513,
+                n = 61,
+                dps = 314897,
             },
             ["Rogue-Outlaw"] = {
                 n = 3,
@@ -276970,8 +276994,8 @@ R.US.meta = (function() return {
                 dps = 308547,
             },
             ["Shaman-Restoration"] = {
-                n = 252,
-                dps = 41769,
+                n = 253,
+                dps = 41815,
             },
             ["Warlock-Affliction"] = {
                 n = 9,
@@ -276986,8 +277010,8 @@ R.US.meta = (function() return {
                 dps = 274832,
             },
             ["Warrior-Arms"] = {
-                n = 256,
-                dps = 300756,
+                n = 258,
+                dps = 300935,
             },
             ["Warrior-Fury"] = {
                 n = 30,
