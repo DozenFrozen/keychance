@@ -71835,6 +71835,54 @@ R.EU.dungeons[2923] = (function() return {
             bp = {323263, 382647, 701067},
         },
         {
+            l = 2,
+            t = 1018.9,
+            b = 3,
+            d = 366239,
+            s = {"Paladin-Protection", "Paladin-Holy", "Shaman-Elemental", "Warrior-Arms", "Druid-Balance"},
+            k = {422.5, 686.0, 1018.8},
+            i = 30,
+            dd = 0,
+            bt = {86.2, 84.2, 86.0},
+            bp = {251624, 273926, 290377},
+        },
+        {
+            l = 2,
+            t = 832.5,
+            b = 3,
+            d = 442448,
+            s = {"Warrior-Protection", "Evoker-Preservation", "Rogue-Subtlety", "Warlock-Demonology", "Hunter-Marksmanship"},
+            k = {313.2, 564.2, 832.4},
+            i = 35,
+            dd = 0,
+            bt = {76.7, 90.1, 75.8},
+            bp = {284721, 256247, 329327},
+        },
+        {
+            l = 2,
+            t = 742.6,
+            b = 3,
+            d = 493844,
+            s = {"Paladin-Protection", "Monk-Mistweaver", "Druid-Balance", "Warlock-Demonology", "Mage-Arcane"},
+            k = {306.5, 493.0, 742.4},
+            i = 23,
+            dd = 1,
+            bt = {55.0, 55.3, 63.5},
+            bp = {397088, 416229, 392807},
+        },
+        {
+            l = 2,
+            t = 702.4,
+            b = 3,
+            d = 539364,
+            s = {"Monk-Brewmaster", "Druid-Restoration", "Rogue-Assassination", "Warlock-Demonology", "DeathKnight-Frost"},
+            k = {281.1, 463.7, 702.1},
+            i = 31,
+            dd = 1,
+            bt = {54.0, 55.1, 70.1},
+            bp = {404953, 405286, 554090},
+        },
+        {
             l = 3,
             t = 1053.1,
             b = 3,
@@ -75738,15 +75786,15 @@ R.EU.dungeons[2923] = (function() return {
 } end)()
 R.EU.meta = (function() return {
     [2] = {
-        runs = 201,
+        runs = 205,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 48,
                 dps = 70420,
             },
             ["DeathKnight-Frost"] = {
-                n = 19,
-                dps = 140592,
+                n = 20,
+                dps = 144988,
             },
             ["DeathKnight-Unholy"] = {
                 n = 11,
@@ -75765,8 +75813,8 @@ R.EU.meta = (function() return {
                 dps = 71527,
             },
             ["Druid-Balance"] = {
-                n = 14,
-                dps = 106878,
+                n = 16,
+                dps = 105039,
             },
             ["Druid-Feral"] = {
                 n = 14,
@@ -75777,8 +75825,8 @@ R.EU.meta = (function() return {
                 dps = 57749,
             },
             ["Druid-Restoration"] = {
-                n = 32,
-                dps = 6798,
+                n = 33,
+                dps = 8127,
             },
             ["Evoker-Augmentation"] = {
                 n = 1,
@@ -75789,24 +75837,24 @@ R.EU.meta = (function() return {
                 dps = 95993,
             },
             ["Evoker-Preservation"] = {
-                n = 10,
-                dps = 20368,
+                n = 11,
+                dps = 20201,
             },
             ["Hunter-BeastMastery"] = {
                 n = 63,
                 dps = 142464,
             },
             ["Hunter-Marksmanship"] = {
-                n = 12,
-                dps = 92242,
+                n = 13,
+                dps = 92966,
             },
             ["Hunter-Survival"] = {
                 n = 12,
                 dps = 103592,
             },
             ["Mage-Arcane"] = {
-                n = 40,
-                dps = 106527,
+                n = 41,
+                dps = 106688,
             },
             ["Mage-Fire"] = {
                 n = 6,
@@ -75817,24 +75865,24 @@ R.EU.meta = (function() return {
                 dps = 103954,
             },
             ["Monk-Brewmaster"] = {
-                n = 20,
-                dps = 61546,
+                n = 21,
+                dps = 60223,
             },
             ["Monk-Mistweaver"] = {
-                n = 28,
-                dps = 22596,
+                n = 29,
+                dps = 22610,
             },
             ["Monk-Windwalker"] = {
                 n = 14,
                 dps = 100499,
             },
             ["Paladin-Holy"] = {
-                n = 38,
-                dps = 15932,
+                n = 39,
+                dps = 15583,
             },
             ["Paladin-Protection"] = {
-                n = 50,
-                dps = 78391,
+                n = 52,
+                dps = 76959,
             },
             ["Paladin-Retribution"] = {
                 n = 62,
@@ -75853,20 +75901,20 @@ R.EU.meta = (function() return {
                 dps = 115015,
             },
             ["Rogue-Assassination"] = {
-                n = 10,
-                dps = 102603,
+                n = 11,
+                dps = 105674,
             },
             ["Rogue-Outlaw"] = {
                 n = 6,
                 dps = 66241,
             },
             ["Rogue-Subtlety"] = {
-                n = 32,
-                dps = 143416,
+                n = 33,
+                dps = 143426,
             },
             ["Shaman-Elemental"] = {
-                n = 61,
-                dps = 107581,
+                n = 62,
+                dps = 107766,
             },
             ["Shaman-Enhancement"] = {
                 n = 21,
@@ -75881,24 +75929,24 @@ R.EU.meta = (function() return {
                 dps = 108713,
             },
             ["Warlock-Demonology"] = {
-                n = 35,
-                dps = 126346,
+                n = 38,
+                dps = 126192,
             },
             ["Warlock-Destruction"] = {
                 n = 5,
                 dps = 104884,
             },
             ["Warrior-Arms"] = {
-                n = 41,
-                dps = 107280,
+                n = 42,
+                dps = 107832,
             },
             ["Warrior-Fury"] = {
                 n = 12,
                 dps = 101313,
             },
             ["Warrior-Protection"] = {
-                n = 27,
-                dps = 80487,
+                n = 28,
+                dps = 81262,
             },
         },
     },
