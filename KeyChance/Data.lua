@@ -76039,6 +76039,18 @@ R.EU.dungeons[2859] = (function() return {
             l = 21,
             t = 1651.3,
             b = 1,
+            d = 1675809,
+            s = {"Druid-Guardian", "Paladin-Holy", "Mage-Arcane", "Shaman-Enhancement", "Warrior-Arms"},
+            k = {525.4, 828.7, 1192.5, 1650.9},
+            i = 157,
+            dd = 2,
+            bt = {217.7, 218.3, 226.9, 197.4},
+            bp = {1657769, 901057, 783886, 1499453},
+        },
+        {
+            l = 21,
+            t = 1651.3,
+            b = 1,
             d = 1669976,
             s = {"Druid-Guardian", "Paladin-Holy", "Rogue-Subtlety", "Mage-Arcane", "Shaman-Elemental"},
             k = {518.7, 822.9, 1188.2, 1651.0},
@@ -76046,6 +76058,18 @@ R.EU.dungeons[2859] = (function() return {
             dd = 2,
             bt = {227.3, 219.6, 228.3, 210.7},
             bp = {1525456, 878111, 1161510, 1437601},
+        },
+        {
+            l = 21,
+            t = 1651.4,
+            b = 1,
+            d = 1733490,
+            s = {"DeathKnight-Blood", "Paladin-Holy", "Rogue-Subtlety", "Shaman-Elemental", "Warrior-Arms"},
+            k = {513.4, 838.4, 1176.8, 1651.1},
+            i = 170,
+            dd = 4,
+            bt = {223.8, 226.4, 221.1, 215.7},
+            bp = {1670431, 863431, 843339, 1590273},
         },
         {
             l = 21,
@@ -94045,11 +94069,11 @@ R.EU.meta = (function() return {
         },
     },
     [21] = {
-        runs = 402,
+        runs = 404,
         specs = {
             ["DeathKnight-Blood"] = {
-                n = 102,
-                dps = 267939,
+                n = 103,
+                dps = 268196,
             },
             ["DeathKnight-Frost"] = {
                 n = 17,
@@ -94080,8 +94104,8 @@ R.EU.meta = (function() return {
                 dps = 462152,
             },
             ["Druid-Guardian"] = {
-                n = 270,
-                dps = 231971,
+                n = 271,
+                dps = 232063,
             },
             ["Druid-Restoration"] = {
                 n = 4,
@@ -94104,8 +94128,8 @@ R.EU.meta = (function() return {
                 dps = 443157,
             },
             ["Mage-Arcane"] = {
-                n = 98,
-                dps = 414217,
+                n = 99,
+                dps = 414452,
             },
             ["Monk-Brewmaster"] = {
                 n = 12,
@@ -94120,8 +94144,8 @@ R.EU.meta = (function() return {
                 dps = 451056,
             },
             ["Paladin-Holy"] = {
-                n = 256,
-                dps = 76428,
+                n = 258,
+                dps = 76356,
             },
             ["Paladin-Protection"] = {
                 n = 6,
@@ -94152,16 +94176,16 @@ R.EU.meta = (function() return {
                 dps = 446594,
             },
             ["Rogue-Subtlety"] = {
-                n = 282,
-                dps = 470046,
+                n = 283,
+                dps = 470195,
             },
             ["Shaman-Elemental"] = {
-                n = 239,
-                dps = 417997,
+                n = 240,
+                dps = 418190,
             },
             ["Shaman-Enhancement"] = {
-                n = 25,
-                dps = 411567,
+                n = 26,
+                dps = 413096,
             },
             ["Shaman-Restoration"] = {
                 n = 109,
@@ -94176,8 +94200,8 @@ R.EU.meta = (function() return {
                 dps = 449480,
             },
             ["Warrior-Arms"] = {
-                n = 267,
-                dps = 402498,
+                n = 269,
+                dps = 402697,
             },
             ["Warrior-Fury"] = {
                 n = 3,
