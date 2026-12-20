@@ -78792,6 +78792,18 @@ R.EU.dungeons[2813] = (function() return {
         },
         {
             l = 22,
+            t = 1842.7,
+            b = 1,
+            d = 1637527,
+            s = {"Druid-Guardian", "Paladin-Holy", "Shaman-Elemental", "Rogue-Subtlety", "Warrior-Arms"},
+            k = {475.8, 784.9, 1344.7, 1842.5},
+            i = 360,
+            dd = 2,
+            bt = {153.9, 208.4, 223.8, 241.9},
+            bp = {1644932, 1386480, 857009, 1090447},
+        },
+        {
+            l = 22,
             t = 1842.8,
             b = 1,
             d = 1660232,
@@ -168326,7 +168338,7 @@ R.EU.meta = (function() return {
         },
     },
     [22] = {
-        runs = 594,
+        runs = 595,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 156,
@@ -168361,8 +168373,8 @@ R.EU.meta = (function() return {
                 dps = 497242,
             },
             ["Druid-Guardian"] = {
-                n = 383,
-                dps = 245776,
+                n = 384,
+                dps = 245778,
             },
             ["Druid-Restoration"] = {
                 n = 5,
@@ -168409,8 +168421,8 @@ R.EU.meta = (function() return {
                 dps = 478204,
             },
             ["Paladin-Holy"] = {
-                n = 412,
-                dps = 81351,
+                n = 413,
+                dps = 81370,
             },
             ["Paladin-Protection"] = {
                 n = 15,
@@ -168441,12 +168453,12 @@ R.EU.meta = (function() return {
                 dps = 420111,
             },
             ["Rogue-Subtlety"] = {
-                n = 427,
-                dps = 485269,
+                n = 428,
+                dps = 485289,
             },
             ["Shaman-Elemental"] = {
-                n = 390,
-                dps = 435986,
+                n = 391,
+                dps = 435945,
             },
             ["Shaman-Enhancement"] = {
                 n = 14,
@@ -168465,8 +168477,8 @@ R.EU.meta = (function() return {
                 dps = 281332,
             },
             ["Warrior-Arms"] = {
-                n = 426,
-                dps = 422117,
+                n = 427,
+                dps = 422037,
             },
             ["Warrior-Fury"] = {
                 n = 3,
