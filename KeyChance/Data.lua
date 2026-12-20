@@ -215012,6 +215012,18 @@ R.US.dungeons[1762] = (function() return {
         },
         {
             l = 20,
+            t = 1780.9,
+            b = 1,
+            d = 1046247,
+            s = {"DeathKnight-Blood", "Monk-Mistweaver", "Warrior-Arms", "Shaman-Elemental", "Rogue-Subtlety"},
+            k = {394.2, 1029.4, 1430.7, 1780.5},
+            i = 56,
+            dd = 2,
+            bt = {186.9, 196.1, 247.6, 216.1},
+            bp = {741154, 857883, 668146, 900276},
+        },
+        {
+            l = 20,
             t = 1739.5,
             b = 1,
             d = 1093938,
@@ -319111,11 +319123,11 @@ R.US.meta = (function() return {
         },
     },
     [20] = {
-        runs = 518,
+        runs = 519,
         specs = {
             ["DeathKnight-Blood"] = {
-                n = 169,
-                dps = 240311,
+                n = 170,
+                dps = 239850,
             },
             ["DeathKnight-Frost"] = {
                 n = 40,
@@ -319194,8 +319206,8 @@ R.US.meta = (function() return {
                 dps = 188911,
             },
             ["Monk-Mistweaver"] = {
-                n = 17,
-                dps = 73790,
+                n = 18,
+                dps = 72650,
             },
             ["Monk-Windwalker"] = {
                 n = 41,
@@ -319234,12 +319246,12 @@ R.US.meta = (function() return {
                 dps = 368337,
             },
             ["Rogue-Subtlety"] = {
-                n = 242,
-                dps = 436699,
+                n = 243,
+                dps = 436220,
             },
             ["Shaman-Elemental"] = {
-                n = 241,
-                dps = 390029,
+                n = 242,
+                dps = 389338,
             },
             ["Shaman-Enhancement"] = {
                 n = 28,
@@ -319262,8 +319274,8 @@ R.US.meta = (function() return {
                 dps = 310940,
             },
             ["Warrior-Arms"] = {
-                n = 299,
-                dps = 374297,
+                n = 300,
+                dps = 374010,
             },
             ["Warrior-Fury"] = {
                 n = 8,
