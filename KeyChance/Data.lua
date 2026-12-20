@@ -328768,6 +328768,42 @@ R.US.dungeons[2859] = (function() return {
         },
         {
             l = 8,
+            t = 652.2,
+            b = 3,
+            d = 1203265,
+            s = {"Paladin-Protection", "Priest-Holy", "DeathKnight-Frost", "Warlock-Demonology", "Shaman-Elemental"},
+            k = {195.0, 310.3, 459.0, 652.1},
+            i = 50,
+            dd = 0,
+            bt = {74.2, 89.2, 70.3, 72.3},
+            bp = {1276375, 1049675, 705740, 1119772},
+        },
+        {
+            l = 8,
+            t = 963.8,
+            b = 3,
+            d = 779767,
+            s = {"Paladin-Protection", "Paladin-Holy", "Warlock-Demonology", "DemonHunter-Havoc", "Shaman-Elemental"},
+            k = {307.3, 470.0, 700.7, 963.6},
+            i = 62,
+            dd = 1,
+            bt = {113.0, 113.0, 124.0, 102.2},
+            bp = {866340, 479439, 519683, 723514},
+        },
+        {
+            l = 8,
+            t = 725.1,
+            b = 3,
+            d = 997260,
+            s = {"DeathKnight-Blood", "Shaman-Restoration", "Warrior-Arms", "DemonHunter-Havoc", "Priest-Shadow"},
+            k = {246.1, 365.2, 553.1, 725.0},
+            i = 45,
+            dd = 0,
+            bt = {75.5, 75.8, 71.2, 61.1},
+            bp = {1198312, 732652, 601902, 1027791},
+        },
+        {
+            l = 8,
             t = 1078.6,
             b = 3,
             d = 698574,
@@ -351571,15 +351607,15 @@ R.US.meta = (function() return {
         },
     },
     [8] = {
-        runs = 644,
+        runs = 647,
         specs = {
             ["DeathKnight-Blood"] = {
-                n = 130,
-                dps = 115218,
+                n = 131,
+                dps = 115669,
             },
             ["DeathKnight-Frost"] = {
-                n = 54,
-                dps = 192099,
+                n = 55,
+                dps = 194906,
             },
             ["DeathKnight-Unholy"] = {
                 n = 32,
@@ -351590,8 +351626,8 @@ R.US.meta = (function() return {
                 dps = 169476,
             },
             ["DemonHunter-Havoc"] = {
-                n = 64,
-                dps = 191161,
+                n = 66,
+                dps = 192062,
             },
             ["DemonHunter-Vengeance"] = {
                 n = 49,
@@ -351662,12 +351698,12 @@ R.US.meta = (function() return {
                 dps = 195958,
             },
             ["Paladin-Holy"] = {
-                n = 135,
-                dps = 26981,
+                n = 136,
+                dps = 26880,
             },
             ["Paladin-Protection"] = {
-                n = 208,
-                dps = 117804,
+                n = 210,
+                dps = 118455,
             },
             ["Paladin-Retribution"] = {
                 n = 183,
@@ -351678,12 +351714,12 @@ R.US.meta = (function() return {
                 dps = 19501,
             },
             ["Priest-Holy"] = {
-                n = 143,
-                dps = 17167,
+                n = 144,
+                dps = 17262,
             },
             ["Priest-Shadow"] = {
-                n = 54,
-                dps = 165283,
+                n = 55,
+                dps = 167556,
             },
             ["Rogue-Assassination"] = {
                 n = 33,
@@ -351698,32 +351734,32 @@ R.US.meta = (function() return {
                 dps = 217938,
             },
             ["Shaman-Elemental"] = {
-                n = 186,
-                dps = 194671,
+                n = 188,
+                dps = 196303,
             },
             ["Shaman-Enhancement"] = {
                 n = 52,
                 dps = 204822,
             },
             ["Shaman-Restoration"] = {
-                n = 141,
-                dps = 28637,
+                n = 142,
+                dps = 28671,
             },
             ["Warlock-Affliction"] = {
                 n = 19,
                 dps = 232402,
             },
             ["Warlock-Demonology"] = {
-                n = 163,
-                dps = 205198,
+                n = 165,
+                dps = 205887,
             },
             ["Warlock-Destruction"] = {
                 n = 16,
                 dps = 159860,
             },
             ["Warrior-Arms"] = {
-                n = 108,
-                dps = 185342,
+                n = 109,
+                dps = 185967,
             },
             ["Warrior-Fury"] = {
                 n = 43,
