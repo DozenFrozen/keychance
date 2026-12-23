@@ -68985,6 +68985,30 @@ R.EU.dungeons[2859] = (function() return {
         },
         {
             l = 19,
+            t = 1514.1,
+            b = 1,
+            d = 1549431,
+            s = {"DeathKnight-Blood", "Priest-Holy", "Mage-Arcane", "Shaman-Elemental", "DemonHunter-Devourer"},
+            k = {501.6, 767.5, 1093.0, 1514.0},
+            i = 140,
+            dd = 2,
+            bt = {180.7, 166.5, 169.2, 164.9},
+            bp = {1430732, 873594, 866395, 1374454},
+        },
+        {
+            l = 19,
+            t = 1528.6,
+            b = 1,
+            d = 1546842,
+            s = {"DemonHunter-Vengeance", "Paladin-Holy", "Paladin-Retribution", "Hunter-BeastMastery", "Rogue-Subtlety"},
+            k = {478.0, 742.5, 1068.3, 1528.6},
+            i = 122,
+            dd = 2,
+            bt = {197.0, 167.1, 158.9, 169.0},
+            bp = {1274034, 892371, 695635, 1379468},
+        },
+        {
+            l = 19,
             t = 1529.1,
             b = 1,
             d = 1472706,
@@ -68994,6 +69018,18 @@ R.EU.dungeons[2859] = (function() return {
             dd = 0,
             bt = {210.3, 181.3, 165.9, 187.9},
             bp = {1391231, 771090, 884618, 1300453},
+        },
+        {
+            l = 19,
+            t = 1529.6,
+            b = 1,
+            d = 1449679,
+            s = {"DeathKnight-Blood", "Paladin-Holy", "Hunter-Marksmanship", "Priest-Shadow", "Rogue-Subtlety"},
+            k = {496.2, 787.0, 1096.8, 1529.4},
+            i = 112,
+            dd = 1,
+            bt = {212.6, 208.3, 192.9, 190.5},
+            bp = {1362649, 741484, 660668, 1282605},
         },
         {
             l = 19,
@@ -69054,6 +69090,18 @@ R.EU.dungeons[2859] = (function() return {
             dd = 1,
             bt = {201.8, 192.5, 181.1, 187.2},
             bp = {1346608, 789168, 723521, 1304813},
+        },
+        {
+            l = 19,
+            t = 1540.3,
+            b = 1,
+            d = 1435048,
+            s = {"Druid-Guardian", "Paladin-Holy", "DemonHunter-Devourer", "Mage-Arcane", "Shaman-Enhancement"},
+            k = {442.5, 721.8, 1070.1, 1540.2},
+            i = 108,
+            dd = 3,
+            bt = {192.9, 187.9, 170.4, 179.8},
+            bp = {1360871, 771007, 959135, 1358578},
         },
         {
             l = 19,
@@ -86131,11 +86179,11 @@ R.EU.meta = (function() return {
         },
     },
     [19] = {
-        runs = 414,
+        runs = 418,
         specs = {
             ["DeathKnight-Blood"] = {
-                n = 151,
-                dps = 229023,
+                n = 153,
+                dps = 228900,
             },
             ["DeathKnight-Frost"] = {
                 n = 16,
@@ -86146,16 +86194,16 @@ R.EU.meta = (function() return {
                 dps = 412042,
             },
             ["DemonHunter-Devourer"] = {
-                n = 54,
-                dps = 377439,
+                n = 56,
+                dps = 378329,
             },
             ["DemonHunter-Havoc"] = {
                 n = 40,
                 dps = 360633,
             },
             ["DemonHunter-Vengeance"] = {
-                n = 18,
-                dps = 194851,
+                n = 19,
+                dps = 196629,
             },
             ["Druid-Balance"] = {
                 n = 14,
@@ -86166,8 +86214,8 @@ R.EU.meta = (function() return {
                 dps = 393917,
             },
             ["Druid-Guardian"] = {
-                n = 185,
-                dps = 202899,
+                n = 186,
+                dps = 202788,
             },
             ["Druid-Restoration"] = {
                 n = 8,
@@ -86186,20 +86234,20 @@ R.EU.meta = (function() return {
                 dps = 102486,
             },
             ["Hunter-BeastMastery"] = {
-                n = 68,
-                dps = 380279,
+                n = 69,
+                dps = 380563,
             },
             ["Hunter-Marksmanship"] = {
-                n = 8,
-                dps = 429768,
+                n = 9,
+                dps = 426705,
             },
             ["Hunter-Survival"] = {
                 n = 3,
                 dps = 415704,
             },
             ["Mage-Arcane"] = {
-                n = 164,
-                dps = 364535,
+                n = 166,
+                dps = 365049,
             },
             ["Mage-Fire"] = {
                 n = 2,
@@ -86222,28 +86270,28 @@ R.EU.meta = (function() return {
                 dps = 380727,
             },
             ["Paladin-Holy"] = {
-                n = 196,
-                dps = 64186,
+                n = 199,
+                dps = 64189,
             },
             ["Paladin-Protection"] = {
                 n = 31,
                 dps = 214315,
             },
             ["Paladin-Retribution"] = {
-                n = 81,
-                dps = 387056,
+                n = 82,
+                dps = 387005,
             },
             ["Priest-Discipline"] = {
                 n = 2,
                 dps = 54866,
             },
             ["Priest-Holy"] = {
-                n = 25,
-                dps = 33809,
+                n = 26,
+                dps = 33682,
             },
             ["Priest-Shadow"] = {
-                n = 17,
-                dps = 343634,
+                n = 18,
+                dps = 345281,
             },
             ["Rogue-Assassination"] = {
                 n = 25,
@@ -86254,16 +86302,16 @@ R.EU.meta = (function() return {
                 dps = 317963,
             },
             ["Rogue-Subtlety"] = {
-                n = 191,
-                dps = 428598,
+                n = 193,
+                dps = 428703,
             },
             ["Shaman-Elemental"] = {
-                n = 171,
-                dps = 368945,
+                n = 172,
+                dps = 369255,
             },
             ["Shaman-Enhancement"] = {
-                n = 24,
-                dps = 398261,
+                n = 25,
+                dps = 399528,
             },
             ["Shaman-Restoration"] = {
                 n = 139,
