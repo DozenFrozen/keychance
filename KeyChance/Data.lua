@@ -35743,6 +35743,30 @@ R.EU.dungeons[2521] = (function() return {
         },
         {
             l = 12,
+            t = 836.0,
+            b = 3,
+            d = 1479203,
+            s = {"Paladin-Protection", "Shaman-Restoration", "Shaman-Elemental", "DemonHunter-Havoc", "Rogue-Subtlety"},
+            k = {237.5, 629.6, 835.9},
+            i = 87,
+            dd = 3,
+            bt = {134.5, 134.3, 106.9},
+            bp = {1964377, 904236, 1090584},
+        },
+        {
+            l = 12,
+            t = 962.5,
+            b = 3,
+            d = 1136055,
+            s = {"Warrior-Protection", "Shaman-Restoration", "Hunter-BeastMastery", "Priest-Shadow", "Rogue-Subtlety"},
+            k = {262.4, 683.3, 897.2},
+            i = 68,
+            dd = 0,
+            bt = {125.4, 122.0, 115.3},
+            bp = {1407745, 637938, 667088},
+        },
+        {
+            l = 12,
             t = 940.1,
             b = 3,
             d = 1137988,
@@ -68372,7 +68396,7 @@ R.EU.meta = (function() return {
         },
     },
     [12] = {
-        runs = 328,
+        runs = 330,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 81,
@@ -68391,8 +68415,8 @@ R.EU.meta = (function() return {
                 dps = 285887,
             },
             ["DemonHunter-Havoc"] = {
-                n = 48,
-                dps = 275348,
+                n = 49,
+                dps = 277564,
             },
             ["DemonHunter-Vengeance"] = {
                 n = 40,
@@ -68427,8 +68451,8 @@ R.EU.meta = (function() return {
                 dps = 45852,
             },
             ["Hunter-BeastMastery"] = {
-                n = 60,
-                dps = 274040,
+                n = 61,
+                dps = 275451,
             },
             ["Hunter-Marksmanship"] = {
                 n = 17,
@@ -68467,8 +68491,8 @@ R.EU.meta = (function() return {
                 dps = 53985,
             },
             ["Paladin-Protection"] = {
-                n = 84,
-                dps = 157393,
+                n = 85,
+                dps = 158431,
             },
             ["Paladin-Retribution"] = {
                 n = 78,
@@ -68483,8 +68507,8 @@ R.EU.meta = (function() return {
                 dps = 29124,
             },
             ["Priest-Shadow"] = {
-                n = 31,
-                dps = 247279,
+                n = 32,
+                dps = 246698,
             },
             ["Rogue-Assassination"] = {
                 n = 7,
@@ -68495,20 +68519,20 @@ R.EU.meta = (function() return {
                 dps = 295419,
             },
             ["Rogue-Subtlety"] = {
-                n = 118,
-                dps = 318592,
+                n = 120,
+                dps = 319799,
             },
             ["Shaman-Elemental"] = {
-                n = 67,
-                dps = 284366,
+                n = 68,
+                dps = 285745,
             },
             ["Shaman-Enhancement"] = {
                 n = 35,
                 dps = 280550,
             },
             ["Shaman-Restoration"] = {
-                n = 84,
-                dps = 38297,
+                n = 86,
+                dps = 38341,
             },
             ["Warlock-Affliction"] = {
                 n = 11,
@@ -68531,8 +68555,8 @@ R.EU.meta = (function() return {
                 dps = 291221,
             },
             ["Warrior-Protection"] = {
-                n = 37,
-                dps = 153122,
+                n = 38,
+                dps = 153208,
             },
         },
     },
