@@ -134743,6 +134743,54 @@ R.US.dungeons[2813] = (function() return {
         },
         {
             l = 20,
+            t = 1737.7,
+            b = 1,
+            d = 1427539,
+            s = {"Druid-Guardian", "Shaman-Restoration", "Hunter-BeastMastery", "Warrior-Arms", "Paladin-Retribution"},
+            k = {441.4, 731.9, 1251.6, 1737.6},
+            i = 189,
+            dd = 1,
+            bt = {131.7, 186.6, 194.0, 187.8},
+            bp = {1583377, 1238034, 791631, 1001314},
+        },
+        {
+            l = 20,
+            t = 1737.9,
+            b = 1,
+            d = 1465361,
+            s = {"Druid-Guardian", "Paladin-Holy", "Mage-Arcane", "Warlock-Demonology", "Rogue-Subtlety"},
+            k = {405.0, 716.2, 1211.0, 1737.4},
+            i = 166,
+            dd = 2,
+            bt = {113.8, 199.0, 199.6, 215.9},
+            bp = {1833588, 1249525, 777679, 1029651},
+        },
+        {
+            l = 20,
+            t = 1770.4,
+            b = 1,
+            d = 1472364,
+            s = {"Druid-Guardian", "Monk-Mistweaver", "Warrior-Arms", "Hunter-BeastMastery", "Mage-Arcane"},
+            k = {503.7, 786.3, 1305.7, 1770.0},
+            i = 136,
+            dd = 5,
+            bt = {160.7, 174.1, 220.5, 189.0},
+            bp = {1547521, 1369371, 894807, 1040443},
+        },
+        {
+            l = 20,
+            t = 1770.6,
+            b = 1,
+            d = 1418058,
+            s = {"Monk-Brewmaster", "Paladin-Holy", "Rogue-Subtlety", "Shaman-Enhancement", "Druid-Feral"},
+            k = {485.7, 802.1, 1278.0, 1770.3},
+            i = 188,
+            dd = 0,
+            bt = {188.2, 209.0, 193.9, 223.4},
+            bp = {1318702, 1190576, 788448, 965862},
+        },
+        {
+            l = 20,
             t = 1719.6,
             b = 1,
             d = 1477092,
@@ -189783,7 +189831,7 @@ R.US.meta = (function() return {
         },
     },
     [20] = {
-        runs = 290,
+        runs = 294,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 90,
@@ -189814,12 +189862,12 @@ R.US.meta = (function() return {
                 dps = 388858,
             },
             ["Druid-Feral"] = {
-                n = 15,
-                dps = 441364,
+                n = 16,
+                dps = 439126,
             },
             ["Druid-Guardian"] = {
-                n = 141,
-                dps = 215242,
+                n = 144,
+                dps = 214792,
             },
             ["Druid-Restoration"] = {
                 n = 6,
@@ -189838,8 +189886,8 @@ R.US.meta = (function() return {
                 dps = 96589,
             },
             ["Hunter-BeastMastery"] = {
-                n = 25,
-                dps = 387051,
+                n = 27,
+                dps = 388979,
             },
             ["Hunter-Marksmanship"] = {
                 n = 5,
@@ -189850,8 +189898,8 @@ R.US.meta = (function() return {
                 dps = 395815,
             },
             ["Mage-Arcane"] = {
-                n = 93,
-                dps = 376814,
+                n = 95,
+                dps = 377020,
             },
             ["Mage-Fire"] = {
                 n = 3,
@@ -189862,28 +189910,28 @@ R.US.meta = (function() return {
                 dps = 361528,
             },
             ["Monk-Brewmaster"] = {
-                n = 6,
-                dps = 198327,
+                n = 7,
+                dps = 195671,
             },
             ["Monk-Mistweaver"] = {
-                n = 11,
-                dps = 68629,
+                n = 12,
+                dps = 68421,
             },
             ["Monk-Windwalker"] = {
                 n = 23,
                 dps = 424965,
             },
             ["Paladin-Holy"] = {
-                n = 152,
-                dps = 69751,
+                n = 154,
+                dps = 69565,
             },
             ["Paladin-Protection"] = {
                 n = 11,
                 dps = 219775,
             },
             ["Paladin-Retribution"] = {
-                n = 47,
-                dps = 411259,
+                n = 48,
+                dps = 410941,
             },
             ["Priest-Discipline"] = {
                 n = 4,
@@ -189906,32 +189954,32 @@ R.US.meta = (function() return {
                 dps = 328957,
             },
             ["Rogue-Subtlety"] = {
-                n = 139,
-                dps = 438168,
+                n = 141,
+                dps = 437990,
             },
             ["Shaman-Elemental"] = {
                 n = 125,
                 dps = 394584,
             },
             ["Shaman-Enhancement"] = {
-                n = 21,
-                dps = 384417,
+                n = 22,
+                dps = 383018,
             },
             ["Shaman-Restoration"] = {
-                n = 85,
-                dps = 53241,
+                n = 86,
+                dps = 53215,
             },
             ["Warlock-Demonology"] = {
-                n = 34,
-                dps = 431054,
+                n = 35,
+                dps = 431567,
             },
             ["Warlock-Destruction"] = {
                 n = 1,
                 dps = 464938,
             },
             ["Warrior-Arms"] = {
-                n = 174,
-                dps = 376977,
+                n = 176,
+                dps = 376897,
             },
             ["Warrior-Fury"] = {
                 n = 12,
