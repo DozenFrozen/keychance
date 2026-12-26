@@ -181424,6 +181424,30 @@ R.US.dungeons[1762] = (function() return {
         },
         {
             l = 15,
+            t = 1401.4,
+            b = 2,
+            d = 834605,
+            s = {"DeathKnight-Blood", "Paladin-Holy", "Shaman-Enhancement", "Shaman-Elemental", "Paladin-Retribution"},
+            k = {292.0, 819.8, 1131.7, 1401.0},
+            i = 34,
+            dd = 1,
+            bt = {156.3, 149.8, 176.5, 148.1},
+            bp = {550146, 632906, 676646, 814301},
+        },
+        {
+            l = 15,
+            t = 1425.6,
+            b = 2,
+            d = 837455,
+            s = {"Paladin-Protection", "Priest-Holy", "Priest-Shadow", "Hunter-BeastMastery", "Shaman-Enhancement"},
+            k = {310.1, 821.0, 1184.7, 1425.2},
+            i = 42,
+            dd = 1,
+            bt = {129.9, 122.9, 161.3, 136.0},
+            bp = {618770, 772681, 541137, 896551},
+        },
+        {
+            l = 15,
             t = 1425.9,
             b = 2,
             d = 817686,
@@ -181445,6 +181469,30 @@ R.US.dungeons[1762] = (function() return {
             dd = 0,
             bt = {151.4, 139.0, 181.9, 161.9},
             bp = {550679, 681723, 622230, 749868},
+        },
+        {
+            l = 15,
+            t = 1426.8,
+            b = 2,
+            d = 825214,
+            s = {"Druid-Guardian", "Shaman-Restoration", "Paladin-Retribution", "Mage-Arcane", "Warlock-Demonology"},
+            k = {314.1, 827.5, 1170.4, 1426.3},
+            i = 40,
+            dd = 1,
+            bt = {126.2, 129.8, 177.2, 142.8},
+            bp = {640251, 730414, 492362, 848636},
+        },
+        {
+            l = 15,
+            t = 1427.0,
+            b = 2,
+            d = 848836,
+            s = {"DeathKnight-Blood", "Priest-Holy", "Druid-Balance", "Mage-Arcane", "DemonHunter-Devourer"},
+            k = {277.3, 809.0, 1176.9, 1426.6},
+            i = 45,
+            dd = 2,
+            bt = {141.8, 129.8, 197.7, 140.8},
+            bp = {587683, 730294, 697089, 870057},
         },
         {
             l = 15,
@@ -275370,11 +275418,11 @@ R.US.meta = (function() return {
         },
     },
     [15] = {
-        runs = 566,
+        runs = 570,
         specs = {
             ["DeathKnight-Blood"] = {
-                n = 144,
-                dps = 176321,
+                n = 146,
+                dps = 175895,
             },
             ["DeathKnight-Frost"] = {
                 n = 57,
@@ -275385,8 +275433,8 @@ R.US.meta = (function() return {
                 dps = 303030,
             },
             ["DemonHunter-Devourer"] = {
-                n = 89,
-                dps = 310605,
+                n = 90,
+                dps = 309253,
             },
             ["DemonHunter-Havoc"] = {
                 n = 51,
@@ -275397,16 +275445,16 @@ R.US.meta = (function() return {
                 dps = 162574,
             },
             ["Druid-Balance"] = {
-                n = 42,
-                dps = 283341,
+                n = 43,
+                dps = 283164,
             },
             ["Druid-Feral"] = {
                 n = 26,
                 dps = 312382,
             },
             ["Druid-Guardian"] = {
-                n = 189,
-                dps = 156486,
+                n = 190,
+                dps = 156274,
             },
             ["Druid-Restoration"] = {
                 n = 31,
@@ -275425,8 +275473,8 @@ R.US.meta = (function() return {
                 dps = 60417,
             },
             ["Hunter-BeastMastery"] = {
-                n = 155,
-                dps = 293293,
+                n = 156,
+                dps = 292546,
             },
             ["Hunter-Marksmanship"] = {
                 n = 20,
@@ -275437,8 +275485,8 @@ R.US.meta = (function() return {
                 dps = 291318,
             },
             ["Mage-Arcane"] = {
-                n = 205,
-                dps = 294259,
+                n = 207,
+                dps = 293590,
             },
             ["Mage-Fire"] = {
                 n = 4,
@@ -275461,28 +275509,28 @@ R.US.meta = (function() return {
                 dps = 329841,
             },
             ["Paladin-Holy"] = {
-                n = 166,
-                dps = 48547,
+                n = 167,
+                dps = 48549,
             },
             ["Paladin-Protection"] = {
-                n = 106,
-                dps = 162440,
+                n = 107,
+                dps = 162214,
             },
             ["Paladin-Retribution"] = {
-                n = 140,
-                dps = 311417,
+                n = 142,
+                dps = 310219,
             },
             ["Priest-Discipline"] = {
                 n = 19,
                 dps = 30511,
             },
             ["Priest-Holy"] = {
-                n = 70,
-                dps = 27803,
+                n = 72,
+                dps = 28121,
             },
             ["Priest-Shadow"] = {
-                n = 30,
-                dps = 279660,
+                n = 31,
+                dps = 277904,
             },
             ["Rogue-Assassination"] = {
                 n = 51,
@@ -275497,24 +275545,24 @@ R.US.meta = (function() return {
                 dps = 339829,
             },
             ["Shaman-Elemental"] = {
-                n = 136,
-                dps = 305058,
+                n = 137,
+                dps = 304567,
             },
             ["Shaman-Enhancement"] = {
-                n = 52,
-                dps = 301267,
+                n = 54,
+                dps = 298025,
             },
             ["Shaman-Restoration"] = {
-                n = 192,
-                dps = 41720,
+                n = 193,
+                dps = 41678,
             },
             ["Warlock-Affliction"] = {
                 n = 8,
                 dps = 310606,
             },
             ["Warlock-Demonology"] = {
-                n = 133,
-                dps = 325893,
+                n = 134,
+                dps = 324995,
             },
             ["Warlock-Destruction"] = {
                 n = 5,
