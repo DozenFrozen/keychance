@@ -5,7 +5,7 @@ local R = {}
 
 -- ===== EU =====
 R.EU = {
-    generated = "2026-12-27",
+    generated = "2026-12-28",
     complete = true,
     zone = {
         id = 55,
@@ -179808,7 +179808,7 @@ R.EU.meta = (function() return {
 
 -- ===== US =====
 R.US = {
-    generated = "2026-12-27",
+    generated = "2026-12-28",
     complete = true,
     zone = {
         id = 55,
