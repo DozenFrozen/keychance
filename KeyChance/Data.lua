@@ -155062,6 +155062,30 @@ R.US.dungeons[2521] = (function() return {
         },
         {
             l = 12,
+            t = 784.6,
+            b = 3,
+            d = 1276039,
+            s = {"Paladin-Protection", "Monk-Mistweaver", "Shaman-Enhancement", "Warlock-Demonology", "Shaman-Elemental"},
+            k = {226.0, 591.2, 784.1},
+            i = 59,
+            dd = 0,
+            bt = {113.6, 95.7, 98.7},
+            bp = {944898, 743981, 781332},
+        },
+        {
+            l = 12,
+            t = 852.2,
+            b = 3,
+            d = 1297241,
+            s = {"Paladin-Protection", "Priest-Discipline", "Shaman-Enhancement", "Warlock-Demonology", "Warrior-Fury"},
+            k = {259.5, 638.6, 851.9},
+            i = 70,
+            dd = 1,
+            bt = {125.5, 106.7, 107.0},
+            bp = {1327245, 845794, 962087},
+        },
+        {
+            l = 12,
             t = 965.0,
             b = 3,
             d = 1108978,
@@ -239499,7 +239523,7 @@ R.US.meta = (function() return {
         },
     },
     [12] = {
-        runs = 436,
+        runs = 438,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 71,
@@ -239582,8 +239606,8 @@ R.US.meta = (function() return {
                 dps = 123744,
             },
             ["Monk-Mistweaver"] = {
-                n = 61,
-                dps = 52871,
+                n = 62,
+                dps = 53233,
             },
             ["Monk-Windwalker"] = {
                 n = 23,
@@ -239594,16 +239618,16 @@ R.US.meta = (function() return {
                 dps = 45426,
             },
             ["Paladin-Protection"] = {
-                n = 122,
-                dps = 154765,
+                n = 124,
+                dps = 155365,
             },
             ["Paladin-Retribution"] = {
                 n = 109,
                 dps = 285396,
             },
             ["Priest-Discipline"] = {
-                n = 21,
-                dps = 28686,
+                n = 22,
+                dps = 28661,
             },
             ["Priest-Holy"] = {
                 n = 70,
@@ -239626,12 +239650,12 @@ R.US.meta = (function() return {
                 dps = 312093,
             },
             ["Shaman-Elemental"] = {
-                n = 108,
-                dps = 267339,
+                n = 109,
+                dps = 268287,
             },
             ["Shaman-Enhancement"] = {
-                n = 62,
-                dps = 292475,
+                n = 64,
+                dps = 293971,
             },
             ["Shaman-Restoration"] = {
                 n = 122,
@@ -239642,8 +239666,8 @@ R.US.meta = (function() return {
                 dps = 281789,
             },
             ["Warlock-Demonology"] = {
-                n = 86,
-                dps = 295557,
+                n = 88,
+                dps = 295782,
             },
             ["Warlock-Destruction"] = {
                 n = 12,
@@ -239654,8 +239678,8 @@ R.US.meta = (function() return {
                 dps = 268399,
             },
             ["Warrior-Fury"] = {
-                n = 26,
-                dps = 268865,
+                n = 27,
+                dps = 274591,
             },
             ["Warrior-Protection"] = {
                 n = 74,
