@@ -76641,6 +76641,18 @@ R.EU.dungeons[2859] = (function() return {
         },
         {
             l = 22,
+            t = 1705.0,
+            b = 1,
+            d = 1793176,
+            s = {"Druid-Guardian", "Paladin-Holy", "Rogue-Subtlety", "Shaman-Enhancement", "DeathKnight-Frost"},
+            k = {518.5, 844.1, 1224.3, 1704.7},
+            i = 179,
+            dd = 2,
+            bt = {250.3, 244.2, 224.8, 233.9},
+            bp = {1459180, 885219, 910653, 1565203},
+        },
+        {
+            l = 22,
             t = 1649.6,
             b = 1,
             d = 1802396,
@@ -94094,15 +94106,15 @@ R.EU.meta = (function() return {
         },
     },
     [22] = {
-        runs = 390,
+        runs = 391,
         specs = {
             ["DeathKnight-Blood"] = {
                 n = 93,
                 dps = 303330,
             },
             ["DeathKnight-Frost"] = {
-                n = 13,
-                dps = 457848,
+                n = 14,
+                dps = 459557,
             },
             ["DemonHunter-Devourer"] = {
                 n = 42,
@@ -94125,8 +94137,8 @@ R.EU.meta = (function() return {
                 dps = 508823,
             },
             ["Druid-Guardian"] = {
-                n = 259,
-                dps = 249473,
+                n = 260,
+                dps = 249453,
             },
             ["Druid-Restoration"] = {
                 n = 4,
@@ -94161,8 +94173,8 @@ R.EU.meta = (function() return {
                 dps = 517414,
             },
             ["Paladin-Holy"] = {
-                n = 269,
-                dps = 84980,
+                n = 270,
+                dps = 84923,
             },
             ["Paladin-Protection"] = {
                 n = 5,
@@ -94193,16 +94205,16 @@ R.EU.meta = (function() return {
                 dps = 396124,
             },
             ["Rogue-Subtlety"] = {
-                n = 271,
-                dps = 496209,
+                n = 272,
+                dps = 496176,
             },
             ["Shaman-Elemental"] = {
                 n = 265,
                 dps = 443234,
             },
             ["Shaman-Enhancement"] = {
-                n = 5,
-                dps = 437349,
+                n = 6,
+                dps = 449499,
             },
             ["Shaman-Restoration"] = {
                 n = 95,
